@@ -565,6 +565,11 @@ fn main() {
             if let Some((k, v)) = rest.split_once('=') {
                 match k {
                     "since" => since = Some(v.to_string()),
+                    "help" | "pretty" | "version" => {
+                        println!("`--{k}` does not take an argument");
+                        print_usage(&program_name);
+                        process::exit(1);
+                    }
                     _ => {
                         println!("Unrecognized option `--{k}`");
                         print_usage(&program_name);
