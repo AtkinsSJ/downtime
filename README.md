@@ -24,8 +24,9 @@ Usage:
   downtime [options]
 
 Options:
-  -p, --pretty   show downtime in pretty format
-  -h, --help     display this help and exit
-  -s, --since    system down since
-  -V, --version  output version information and exit
+  -p, --pretty        show downtime in pretty format
+  -h, --help          display this help and exit
+  -s, --since <when>  compute downtime since the given time
+                      (e.g. "2026-04-01", "yesterday", "2 weeks ago")
+  -V, --version       output version information and exit
 ```
